@@ -23,4 +23,5 @@ This project uses Machine Learning to predict sales based on advertising budgets
 - Visualization
 
 ## Results
-The model successfully predicted sales trends using advertising budget data and demonstrated how Machine Learning can support marketing and business decision-making.
+The model successfully predicted sales trends using advertising budget data and demonstrated how Machine Learning can support marketing and business decision-making."# Sales-Prediction-Model" 
+"# Sales-Prediction-Model" 
